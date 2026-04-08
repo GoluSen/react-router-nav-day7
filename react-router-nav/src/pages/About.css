@@ -1,0 +1,60 @@
+.about-intro {
+  color: var(--text-muted);
+  font-size: 17px;
+  max-width: 560px;
+  margin: 16px 0 48px;
+}
+
+.concepts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+  margin-bottom: 48px;
+}
+
+.concept-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.concept-header {
+  padding: 14px 20px;
+}
+
+.bg-purple { background: rgba(124,109,250,0.15); border-bottom: 1px solid rgba(124,109,250,0.2); }
+.bg-green  { background: rgba(109,250,188,0.1);  border-bottom: 1px solid rgba(109,250,188,0.2); }
+.bg-pink   { background: rgba(250,109,138,0.1);  border-bottom: 1px solid rgba(250,109,138,0.2); }
+
+.concept-term {
+  font-family: 'Syne', sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.concept-desc {
+  padding: 16px 20px 12px;
+  color: var(--text-muted);
+  font-size: 13.5px;
+  line-height: 1.65;
+}
+
+.concept-code {
+  margin: 0 16px 16px;
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px 14px;
+  font-size: 12px;
+  font-family: 'Fira Code', 'Courier New', monospace;
+  color: var(--accent-3);
+  overflow-x: auto;
+  white-space: pre;
+}
+
+.about-footer {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
